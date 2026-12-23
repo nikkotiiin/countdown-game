@@ -716,3 +716,235 @@ body {
 .top-box {
     flex-shrink: 0;
 }
+
+
+/* ========================= */
+/* NARRATIVE SYNOPSIS PAGE   */
+/* ========================= */
+
+.story-page {
+    width: 100%;
+    max-width: 1050px;
+
+    margin: 0 auto;
+
+    padding: 70px 25px 100px;
+
+    text-align: center;
+}
+
+
+/* Main title */
+
+.story-title {
+    margin: 0;
+
+    color: white;
+
+    font-size: 55px;
+}
+
+
+/* Red line */
+
+.story-line {
+    width: 70px;
+    height: 4px;
+
+    margin: 25px auto;
+
+    background-color: #A52A1A;
+
+    border-radius: 10px;
+}
+
+
+/* Description */
+
+.story-description {
+    margin: 0 auto 50px;
+
+    color: #888888;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* Story sections */
+
+.story-section {
+    margin-bottom: 25px;
+
+    padding: 35px 40px;
+
+    background-color: #171717;
+
+    border: 1px solid #292929;
+    border-top: 3px solid #A52A1A;
+
+    border-radius: 12px;
+
+    text-align: left;
+}
+
+
+/* Section headings */
+
+.story-section h3 {
+    margin: 0 0 25px;
+
+    color: white;
+
+    font-size: 28px;
+}
+
+
+/* Story text */
+
+.story-section p {
+    margin: 0 0 20px;
+
+    color: #cccccc;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+}
+
+.story-section p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Terminal message */
+
+.story-terminal {
+    margin: 30px 0;
+
+    padding: 20px;
+
+    background-color: #111111;
+
+    border: 1px solid #303030;
+
+    border-radius: 7px;
+
+    color: #A52A1A;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    text-align: center;
+}
+
+
+/* Freytag's Pyramid */
+
+.story-section .story-structure-label {
+    color: #A52A1A;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 4px;
+}
+
+.story-pyramid {
+    width: 100%;
+
+    margin: 30px 0;
+
+    padding: 15px;
+
+    background-color: #111111;
+
+    border: 1px solid #292929;
+
+    border-radius: 8px;
+}
+
+.story-pyramid svg {
+    display: block;
+
+    width: 100%;
+    height: auto;
+}
+
+
+/* Narrative stages */
+
+.story-stage {
+    margin-top: 20px;
+
+    padding: 20px;
+
+    background-color: #222222;
+
+    border: 1px solid #303030;
+    border-left: 3px solid #A52A1A;
+
+    border-radius: 7px;
+}
+
+.story-stage span {
+    color: #A52A1A;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.story-stage h4 {
+    margin: 10px 0;
+
+    color: white;
+
+    font-size: 21px;
+}
+
+.story-stage p {
+    margin: 0;
+
+    font-size: 15px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .story-page {
+        padding: 50px 20px 70px;
+    }
+
+    .story-title {
+        font-size: 38px;
+    }
+
+    .story-section {
+        padding: 25px 20px;
+    }
+
+    .story-section h3 {
+        font-size: 24px;
+    }
+
+    .story-section p {
+        font-size: 15px;
+    }
+
+    .story-terminal {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .story-pyramid {
+        padding: 5px;
+    }
+
+}
