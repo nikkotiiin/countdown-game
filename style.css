@@ -948,3 +948,41 @@ body {
     }
 
 }
+
+.story-section.character-profile {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    align-items: start;
+    gap: 35px;
+}
+
+.character-art {
+    width: 100%;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.character-info {
+    min-width: 0;
+    grid-column: 2;
+    grid-row: 1;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+
+    .story-section.character-profile {
+        grid-template-columns: 1fr;
+    }
+
+    .character-art {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .character-info {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+}
