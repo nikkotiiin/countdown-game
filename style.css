@@ -702,3 +702,17 @@ body {
     }
 
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+.top-box {
+    flex-shrink: 0;
+}
