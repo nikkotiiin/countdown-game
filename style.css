@@ -949,40 +949,162 @@ body {
 
 }
 
-.story-section.character-profile {
+
+/* ========================= */
+/* CHARACTER PROFILES        */
+/* ========================= */
+
+.character-profile {
     display: grid;
+
     grid-template-columns: 260px minmax(0, 1fr);
+
     align-items: start;
+
     gap: 35px;
 }
 
+
+/* Character artwork */
+
 .character-art {
     width: 100%;
-    grid-column: 1;
-    grid-row: 1;
 }
+
+
+/* Temporary artwork placeholder */
+
+.character-placeholder {
+    width: 100%;
+
+    aspect-ratio: 2 / 3;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background-color: #111111;
+
+    border: 1px dashed #444444;
+
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+.character-placeholder span {
+    color: #777777;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    line-height: 1.8;
+}
+
+.character-placeholder p {
+    margin: 12px 0 0;
+
+    color: #555555;
+
+    font-size: 13px;
+}
+
+
+/* Future character images */
+
+.character-image {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 2 / 3;
+
+    object-fit: contain;
+
+    background-color: #111111;
+
+    border: 1px solid #303030;
+
+    border-radius: 8px;
+}
+
+
+/* Character information */
 
 .character-info {
     min-width: 0;
-    grid-column: 2;
-    grid-row: 1;
-    text-align: left;
 }
 
-@media (max-width: 600px) {
 
-    .story-section.character-profile {
+/* Character role */
+
+.character-info .character-role {
+    margin: 0 0 12px;
+
+    color: #A52A1A;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+
+/* Character name */
+
+.character-info h3 {
+    margin: 0 0 25px;
+
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #303030;
+
+    color: white;
+
+    font-size: 28px;
+}
+
+
+/* Profile labels */
+
+.character-info strong {
+    color: #ffffff;
+
+    font-weight: bold;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .character-profile {
         grid-template-columns: 1fr;
+
+        gap: 25px;
     }
 
     .character-art {
-        grid-column: 1;
-        grid-row: 1;
+        max-width: 260px;
+
+        margin: 0 auto;
     }
 
-    .character-info {
-        grid-column: 1;
-        grid-row: 2;
+    .character-info h3 {
+        font-size: 24px;
+    }
+
+    .character-info .character-role {
+        font-size: 11px;
+
+        letter-spacing: 2px;
     }
 
 }
+
